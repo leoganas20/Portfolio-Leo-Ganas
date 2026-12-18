@@ -1,7 +1,7 @@
 {
   "mainAssemblyName": "Leo.Project.Portfolio.Web",
   "resources": {
-    "hash": "sha256-X2xUkt770g/gBvZZGmipttSs0HG5J7OnGWaRXtbkYcM=",
+    "hash": "sha256-BkZrWoxqIiONr0NfRGiGA2I7aCSOeMPiXO9ncDXdf3w=",
     "fingerprinting": {
       "Blazored.LocalStorage.e6jo5xh325.wasm": "Blazored.LocalStorage.wasm",
       "Microsoft.AspNetCore.Components.tewvsr77fg.wasm": "Microsoft.AspNetCore.Components.wasm",
@@ -48,7 +48,7 @@
       "System.Threading.2ie2xxmcel.wasm": "System.Threading.wasm",
       "System.l1ekyr7hdn.wasm": "System.wasm",
       "System.Private.CoreLib.ktc1mdxt2q.wasm": "System.Private.CoreLib.wasm",
-      "Leo.Project.Portfolio.Web.e5mzukn08m.wasm": "Leo.Project.Portfolio.Web.wasm",
+      "Leo.Project.Portfolio.Web.5wgkovv9ap.wasm": "Leo.Project.Portfolio.Web.wasm",
       "dotnet.js": "dotnet.js",
       "dotnet.native.1t8lwibe0f.js": "dotnet.native.js",
       "dotnet.runtime.33y5wagaqd.js": "dotnet.runtime.js",
@@ -119,7 +119,7 @@
       "System.Text.RegularExpressions.jiuvjc8t8w.wasm": "sha256-Ow8Lhlh4xEJNJr8joUakS7NDOL72sEl7qcdagJXGGjs=",
       "System.Threading.2ie2xxmcel.wasm": "sha256-FgWJa/l3mXTGDKRiE0k9X5mWWQtuChFACLd/8GEC8RY=",
       "System.l1ekyr7hdn.wasm": "sha256-5x3GPplpN5WBojtNwBjuek2x2TSs+aU9Kqx4NhXREXU=",
-      "Leo.Project.Portfolio.Web.e5mzukn08m.wasm": "sha256-HoeWlVEFkZ6sFy4P3UHDusdHs0kZghmgUnZao6OMfHE="
+      "Leo.Project.Portfolio.Web.5wgkovv9ap.wasm": "sha256-hbbAc23ZTc0On/hUdp8XSoWMzfUrWKfEkhYMEAmuhBU="
     }
   },
   "cacheBootResources": true,
