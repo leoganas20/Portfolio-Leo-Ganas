@@ -8,7 +8,7 @@
 <header class="top-bar">
     <div class="container">
         <div class="logo">
-            <img src="images/LGdevLogo.png" alt="LG Dev Software Portfolio Logo" width="100" style="object-fit: contain; @(ThemeService.IsDarkMode ? "filter: brightness(0) invert(1);" : "")">
+            <img src="@(ThemeService.IsDarkMode ? "images/lgsoftware-logo-dark.svg" : "images/lgsoftware-logo-light.svg")" alt="LGSoftware logo" height="32" style="height: 32px; width: auto; display: block;">
         </div>
         @if (new[] { Breakpoint.Xs, Breakpoint.Sm }.Contains(updateBreakpoint))
         {
